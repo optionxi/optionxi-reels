@@ -1,6 +1,9 @@
 import React from "react";
 import { Composition } from "remotion";
 
+import ReelAppIntroV4, { config as configAppIntroV4 } from "./Reels - App Intro/Reel-Intro-v4";
+import ReelGalton, { config as configGalton } from "./Reels - App Features/Reel-Galton board Screener";
+
 import ReelAppIntroV3, { config as configAppIntroV3 } from "./Reels - App Intro/Reel-Intro-v3";
 import ReelAppIntroV2, { config as configAppIntroV2 } from "./Reels - App Intro/Reel-Intro-v2";
 import ReelAppIntroV1, { config as configAppIntroV1 } from "./Reels - App Intro/Reel-Intro";
@@ -25,7 +28,9 @@ export const RemotionRoot: React.FC = () => (
     {/* <Composition id="FreeReel" component={ReelFree} {...configFree} /> */}
 
     {/* Other reels — keep for reference / quick switching */}
-    <Composition id="OptionXiReel"          component={ReelAppIntroV3}         {...configAppIntroV3} />
+    <Composition id="GaltonBoard" component={ReelGalton} {...configGalton} />
+    {/* <Composition id="AppIntrov4"          component={ReelAppIntroV4}         {...configAppIntroV4} /> */}
+    {/* <Composition id="OptionXiReel"          component={ReelAppIntroV3}         {...configAppIntroV3} />
     <Composition id="AppIntroV2"            component={ReelAppIntroV2}         {...configAppIntroV2} />
     <Composition id="AppIntroV1"            component={ReelAppIntroV1}         {...configAppIntroV1} />
     <Composition id="AvatarHowItWorksV2"    component={ReelAvatarHowItWorksV2} {...configAvatarV2} />
@@ -33,6 +38,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MarketSentiment"       component={ReelMarketSentiment}    {...configMarketSentiment} />
     <Composition id="StockResearch"         component={ReelStockResearch}      {...configStockResearch} />
     <Composition id="Screeners"             component={ReelScreeners}          {...configScreeners} />
-    <Composition id="YoutubeIntro"          component={YoutubeIntro}           {...configYoutubeIntro} />
+    <Composition id="YoutubeIntro"          component={YoutubeIntro}           {...configYoutubeIntro} /> */}
   </>
 );
